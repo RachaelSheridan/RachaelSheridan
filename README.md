@@ -1,16 +1,14 @@
-## Hi there 👋
+## It's me, hi, I'm the problem
 
-<!--
-**RachaelSheridan/RachaelSheridan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cytometry in R - Starter questions
 
-Here are some ideas to get you started:
+Location: Michigan, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Favorite Fluor: I'm partial to APC. It's a beautiful shade of blue in the tube. I like all of them for something. Except PerCP-Cy5.5 and PE-Cy5. Not them.
+- Previous Coding Experience: I made some figures in ggplot once out of spite but have forgotten everything I knew about R. In the olden days, I did some TI Basic and Pascal.
+- What I hope to get from this course: Nerdy fun, new skills to support my researchers when they need these tools, understanding of these analyses, confidence in my own abilities, and an occasional gold star and/or cookie. 
+
+### Traditional Profile
+
+Current Projects:
+None yet!
